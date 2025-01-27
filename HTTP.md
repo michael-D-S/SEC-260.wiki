@@ -1,5 +1,6 @@
 # Start Lines: Methods
 
+GO GET FROM LECTUR NOTES!!! 
 
 ## HTTP CRLF
 CRLF=Carriage Return Line Feed:
